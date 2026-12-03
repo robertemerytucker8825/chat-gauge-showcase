@@ -1,8 +1,6 @@
-# Software Showcase
+# Chat Gauge — Software Showcase
 
-Published Windows apps by Robert Tucker.
-
-## Chat Gauge
+A Windows taskbar allowance meter by Robert Tucker.
 
 **Your allowance, always in sight.**
 
@@ -20,7 +18,6 @@ The preview opens on YouTube. The walkthrough shows hovering, the right-click me
 - **[Chat Gauge on Microsoft Store](https://apps.microsoft.com/detail/9PPP6KQK72T0)**
 - **[Robert Tucker's YouTube channel](https://www.youtube.com/@roberttucker9675)** — demonstrations and software updates.
 - **[Join Robert's Discord server](https://discord.gg/Qetauj6pH)** — software announcements, questions, and discussion.
-- **[Chat Gauge product page and feedback](https://github.com/robertemerytucker8825/chat-gauge-public)** — additional public product information and issue reporting.
 
 Microsoft Store listed Chat Gauge at **$1.49 USD, one-time purchase**, checked December 2, 2026. Regional pricing and availability may differ. There is no Chat Gauge subscription.
 
@@ -31,6 +28,10 @@ The triangle shows the **percentage remaining in the active five-hour account al
 Both **five-hour and weekly allowance readings** are available by hovering or opening Details. These are separate allowance windows: the triangle follows the five-hour reading, while the weekly reading is listed separately.
 
 Chat Gauge reports remaining account allowance. It does not measure voice minutes, elapsed time, lifetime usage, every ChatGPT model limit, or a number of messages remaining. It does not provide extra allowance.
+
+### Why I built it
+
+I built Chat Gauge because I wanted to check my remaining Codex allowance while working in other apps, without bringing the main chat window forward.
 
 ### Requirements
 
@@ -87,12 +88,24 @@ Changes to the desktop companion's local service may require a Chat Gauge update
 
 Use **Windows Settings → Apps → Installed apps → Chat Gauge → Uninstall**. Windows manages removal of packaged settings. Uninstalling Chat Gauge does not uninstall the desktop companion.
 
+### Actual app view
+
+![Chat Gauge allowance Details](images/chat-gauge-details.png)
+
+*Actual app screenshot; captured readings are an example, not a live account reading.*
+
+### Promotional artwork
+
+![Chat Gauge promotional illustration; gauge enlarged](images/chat-gauge-launch.png)
+
+*Promotional illustration; the gauge is enlarged for visibility.*
+
 ### Feedback
 
-Ask questions in [Robert's Discord server](https://discord.gg/Qetauj6pH) or report product issues on the [public Chat Gauge feedback page](https://github.com/robertemerytucker8825/chat-gauge-public/issues). Include your Windows version and steps to reproduce a problem. Do not share credentials, private chats, or account details.
+Ask questions in [Robert's Discord server](https://discord.gg/Qetauj6pH) or report product issues on the [this showcase's Issues](https://github.com/robertemerytucker8825/chat-gauge-showcase/issues). Include your Windows version and steps to reproduce a problem. Do not share credentials, private chats, or account details.
 
 ---
 
 Chat Gauge is independent software by Robert Tucker, not affiliated with or endorsed by OpenAI.
 
-This showcase contains public product information. More apps will be added after their Microsoft Store listings are live and approved for promotion.
+This public showcase is dedicated to Chat Gauge. Other apps have their own showcases.
