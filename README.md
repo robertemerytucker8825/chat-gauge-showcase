@@ -33,6 +33,10 @@ Chat Gauge reports remaining account allowance. It does not measure voice minute
 
 I built Chat Gauge because I wanted to check my remaining Codex allowance while working in other apps, without bringing the main chat window forward.
 
+### Compatibility
+
+Compatibility: Chat Gauge supports only allowance readings provided by the compatible ChatGPT/Codex desktop app and its local Codex service. Other chatbots are not supported. Chat Gauge is independent software by Robert Tucker and is not affiliated with or endorsed by OpenAI.
+
 ### Requirements
 
 - Windows 11 x64.
