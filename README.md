@@ -8,10 +8,11 @@ Chat Gauge keeps a compact allowance indicator along your Windows taskbar, so yo
 
 ### Watch the demonstration
 
-[![Watch the Chat Gauge demonstration on YouTube](https://i.ytimg.com/vi/AenR7wpI7Gk/hqdefault.jpg)](https://youtu.be/AenR7wpI7Gk)
+[![Watch the Chat Gauge demonstration on YouTube](https://i.ytimg.com/vi/KGGeYRM4k4E/hqdefault.jpg)](https://youtu.be/KGGeYRM4k4E)
 
-**[Watch the full Chat Gauge walkthrough](https://youtu.be/AenR7wpI7Gk)**  
-The preview opens on YouTube. The walkthrough shows hovering, the right-click menu, allowance Details, repositioning, and an illustrated low-allowance warning.
+**[Watch the full Chat Gauge walkthrough](https://youtu.be/KGGeYRM4k4E)**
+
+The preview opens on YouTube. The walkthrough starts with a real writing workflow and the interruption of checking allowance, then shows hovering, the right-click menu, allowance Details, repositioning, and an illustrated low-allowance warning.
 
 ### Get the app and stay connected
 
