@@ -6,7 +6,20 @@ A Windows taskbar allowance meter by Robert Tucker.
 
 Chat Gauge keeps a compact allowance indicator along your Windows taskbar, so you can check what remains while working in other apps.
 
-### Watch the demonstration
+### New in version 1.0.4
+
+- Use Chat Gauge alongside supported ChatGPT browser tabs and sidebars, as well as the compatible desktop app.
+- Minimize a previously detected browser and keep the gauge visible on the taskbar.
+- Choose the connected account and workspace from **Right-click > User**, including Personal and Business choices.
+- See the selected profile in hover text and the expanded Details window.
+
+**[Watch the full New Features update](https://youtu.be/3upaZOFSxYI)** · **[Watch the New Features Short](https://youtube.com/shorts/3K-dgugOMLQ)**
+
+Select the intended profile manually: Chat Gauge does not automatically follow account changes in ChatGPT. The compatible installed, signed-in local service remains required, even when the desktop window is closed.
+
+[Version notes](CHANGELOG.md)
+
+### Watch the original demonstration
 
 [![Watch the Chat Gauge demonstration on YouTube](https://i.ytimg.com/vi/KGGeYRM4k4E/hqdefault.jpg)](https://youtu.be/KGGeYRM4k4E)
 
@@ -26,7 +39,7 @@ Microsoft Store listed Chat Gauge at **$1.49 USD, one-time purchase**, checked D
 
 ### What Chat Gauge does
 
-The triangle shows the **percentage remaining in the active five-hour account allowance** returned by the compatible desktop app's local Codex service.
+The triangle shows the **percentage remaining in the five-hour allowance for the account and workspace selected in the User menu**, returned by the compatible installed local Codex service.
 
 Both **five-hour and weekly allowance readings** are available by hovering or opening Details. These are separate allowance windows: the triangle follows the five-hour reading, while the weekly reading is listed separately.
 
@@ -38,22 +51,25 @@ I built Chat Gauge because I wanted to check my remaining Codex allowance while 
 
 ### Compatibility
 
-Compatibility: Chat Gauge supports only allowance readings provided by the compatible ChatGPT/Codex desktop app and its local Codex service. Other chatbots are not supported. Chat Gauge is independent software by Robert Tucker and is not affiliated with or endorsed by OpenAI.
+Chat Gauge can appear alongside the compatible ChatGPT/Codex desktop app or a detected ChatGPT browser view. Browser activation supports the active **chatgpt.com** tab and ChatGPT sidebar in compatible **English-language Edge/Chrome** windows. Show the supported browser view once before minimizing. Hidden browser chrome and other languages have not been verified.
+
+Allowance readings come from your selected local-service account, rather than the account selected in the browser. Choose the matching profile from **Right-click > User**. Other chatbots are not supported. Chat Gauge is independent software by Robert Tucker and is not affiliated with or endorsed by OpenAI.
 
 ### Requirements
 
 - Windows 11 x64.
-- The compatible installed ChatGPT/Codex desktop app, signed in and running with its local Codex service.
+- The compatible installed ChatGPT/Codex application and its authenticated local Codex service.
 - Internet access for current allowance readings.
 
-The desktop companion may remain in the background or minimized. **The browser alone is not sufficient for this release.** No separate API key or separate .NET installation is needed.
+The desktop window may be closed during supported browser use. The compatible local service must still be installed and signed in; a browser by itself does not supply the readings. No separate API key or separate .NET installation is needed. Free-plan compatibility has not been verified.
 
 ### Install and get started
 
 1. Install Chat Gauge from its [Microsoft Store listing](https://apps.microsoft.com/detail/9PPP6KQK72T0).
-2. Open the compatible desktop companion and sign in.
-3. Open **Chat Gauge** from Start.
-4. Find the triangle along the primary Windows taskbar.
+2. Install the compatible desktop companion and sign in to its local service.
+3. Open **Chat Gauge** from Start and confirm the account to monitor when prompted.
+4. Open the compatible desktop app, a supported ChatGPT browser tab, or the ChatGPT sidebar.
+5. Right-click the triangle and choose **User** to select the intended connected account and workspace. Check the profile label in the hover popup or Details.
 
 Microsoft Store delivers updates for the Store edition.
 
@@ -63,7 +79,8 @@ Microsoft Store delivers updates for the Store edition.
 | --- | --- |
 | **Hover** — rest the pointer on the gauge without clicking | See five-hour and weekly allowance readings. |
 | **Left-click** the gauge | Open allowance Details, including available reset information and the last reading time. |
-| **Right-click** the gauge | Open the menu: Chat Gauge Details, Start with Windows, and Close meter. |
+| **Right-click** the gauge | Open the menu, including Details, User, Start with Windows, and Close meter. |
+| **Right-click > User** | Select the connected account and workspace whose allowance to display. |
 | **Click, hold, and drag horizontally** | Reposition the gauge along the primary taskbar. Its position is remembered. |
 
 ### Understanding the readings and warning
@@ -79,15 +96,17 @@ The video uses recorded example readings. Its red-flashing warning scene is a la
 
 Right-click the gauge and use **Start with Windows** if you want automatic startup after sign-in. Windows **Settings → Apps → Startup** also controls this setting.
 
-The gauge appears while the compatible desktop companion runs. Minimizing that app does not close the gauge; fully exiting it does.
+The gauge stays active while the compatible desktop app or a detected supported ChatGPT browser view is open. After the browser view has been detected, minimizing the browser keeps the gauge active. When no supported desktop or browser view remains open, the gauge closes.
 
-**Close meter** hides the gauge for the current companion-app run. Open Chat Gauge from its shortcut to bring it back.
+**Close meter** hides the gauge for the current ChatGPT run. Open Chat Gauge from its shortcut to bring it back.
 
 ### If the gauge does not appear or update
 
-1. Check that the compatible desktop companion is open and signed in.
-2. Check the internet connection.
+1. Check that the compatible local service is installed and signed in, and that your internet connection is working.
+2. Open a supported desktop or browser view. For browser use, show the active ChatGPT page or sidebar once before minimizing.
 3. Open Chat Gauge again from Start.
+4. Check **Right-click > User** and confirm that the selected profile matches the account and workspace you want to monitor. Switching accounts in ChatGPT does not change the gauge's selection.
+5. If a connection cannot be verified, reconnect rather than relying on an old reading.
 
 Changes to the desktop companion's local service may require a Chat Gauge update.
 
@@ -99,7 +118,7 @@ Use **Windows Settings → Apps → Installed apps → Chat Gauge → Uninstall*
 
 ![Chat Gauge allowance Details](images/chat-gauge-details.png)
 
-*Actual app screenshot; captured readings are an example, not a live account reading.*
+*Actual app screenshot from an earlier version; captured readings are examples. The current version also labels the selected profile in hover text and Details.*
 
 ### Promotional artwork
 
@@ -109,7 +128,7 @@ Use **Windows Settings → Apps → Installed apps → Chat Gauge → Uninstall*
 
 ### Feedback
 
-Ask questions in [Robert's Discord server](https://discord.gg/Qetauj6pH) or report product issues on the [this showcase's Issues](https://github.com/robertemerytucker8825/chat-gauge-showcase/issues). Include your Windows version and steps to reproduce a problem. Do not share credentials, private chats, or account details.
+Ask questions in [Robert's Discord server](https://discord.gg/Qetauj6pH) or report product issues on [this showcase's Issues](https://github.com/robertemerytucker8825/chat-gauge-showcase/issues). Include your Windows version and steps to reproduce a problem. Do not share credentials, private chats, or account details.
 
 ---
 
