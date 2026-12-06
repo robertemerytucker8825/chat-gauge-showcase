@@ -2,6 +2,8 @@
 
 ## 1.0.4 - December 6, 2026
 
+- Added a distinct new-features video thumbnail above the original demonstration; preview target matches the published new-features video. Documentation diff and whitespace checks passed.
+
 - Added activation for supported ChatGPT browser tabs and sidebars in compatible English-language Edge/Chrome windows.
 - Kept the taskbar gauge active while a previously detected browser is minimized.
 - Added a User menu for selecting the connected account and workspace to monitor, including Personal and Business choices.

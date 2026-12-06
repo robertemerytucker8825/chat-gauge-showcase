@@ -13,6 +13,8 @@ Chat Gauge keeps a compact allowance indicator along your Windows taskbar, so yo
 - Choose the connected account and workspace from **Right-click > User**, including Personal and Business choices.
 - See the selected profile in hover text and the expanded Details window.
 
+[![Chat Gauge 1.0.4 — New Features video](https://i.ytimg.com/vi/3upaZOFSxYI/hqdefault.jpg)](https://youtu.be/3upaZOFSxYI)
+
 **[Watch the full New Features update](https://youtu.be/3upaZOFSxYI)** · **[Watch the New Features Short](https://youtube.com/shorts/3K-dgugOMLQ)**
 
 Select the intended profile manually: Chat Gauge does not automatically follow account changes in ChatGPT. The compatible installed, signed-in local service remains required, even when the desktop window is closed.
